@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sushiran Madrid - Restaurante Japonés</title>
+    <meta name="description" content="Sushiran Madrid: Donde la tradición japonesa se encuentra con el corazón de Madrid. Descubre nuestra carta de sushi y reserva tu mesa.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <!-- Your CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== HEADER & NAVIGATION ==================== -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">Sushiran Madrid</a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active-link">Inicio</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">Sobre Nosotros</a></li>
+                    <li class="nav__item"><a href="#menu" class="nav__link">Carta</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contacto</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close"><i class="fas fa-times"></i></div>
+            </div>
+
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ==================== HOME (HERO SECTION) ==================== -->
+        <section class="home" id="home">
+            <div class="home__container container grid">
+                <div class="home__data">
+                    <h1 class="home__title">Donde la tradición japonesa se encuentra con el corazón de Madrid.</h1>
+                    <p class="home__description">Disfruta de una experiencia culinaria inolvidable con el sushi más fresco y auténtico de la ciudad.</p>
+                    <a href="#menu" class="button">Ver la Carta</a>
+                    <a href="#contact" class="button button--ghost">Reservar Mesa</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== ABOUT US ==================== -->
+        <section class="section about" id="about">
+            <div class="about__container container grid">
+                <div class="about__data">
+                    <h2 class="section__title">Nuestra Historia</h2>
+                    <p class="about__description">Sushiran Madrid nació de la pasión por la auténtica cocina japonesa. Nuestro compromiso es ofrecer ingredientes de la más alta calidad en un ambiente moderno y acogedor. Cada plato es una obra de arte preparada por nuestro talentoso equipo.</p>
+                </div>
+                <div class="about__image">
+                    <!-- استبدل هذه الصورة بصورة لفريق العمل أو داخل المطعم -->
+                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1887" alt="Chef de Sushiran preparando sushi">
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== MENU HIGHLIGHTS ==================== -->
+        <section class="section menu" id="menu">
+            <h2 class="section__title">Platos Destacados</h2>
+            <div class="menu__container container grid">
+                <!-- Dish 1 -->
+                <div class="menu__card">
+                    <!-- استبدل هذه الصورة بصورة طبق حقيقي من القائمة -->
+                    <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?q=80&w=1770" class="menu__img" alt="Plato de sushi variado">
+                    <h3 class="menu__name">Combinado Especial</h3>
+                    <p class="menu__description">Una selección del chef con 15 piezas de nuestro mejor sushi y sashimi.</p>
+                    <span class="menu__price">18.50€</span>
+                </div>
+                <!-- Dish 2 -->
+                <div class="menu__card">
+                    <!-- استبدل هذه الصورة بصورة طبق حقيقي من القائمة -->
+                    <img src="https://images.unsplash.com/photo-1611142028828-567a889db4a5?q=80&w=1770" class="menu__img" alt="Yakisoba de Pollo">
+                    <h3 class="menu__name">Yakisoba de Pollo</h3>
+                    <p class="menu__description">Fideos salteados al wok con pollo tierno, verduras frescas y salsa tradicional.</p>
+                    <span class="menu__price">9.50€</span>
+                </div>
+                <!-- Dish 3 -->
+                <div class="menu__card">
+                    <!-- استبدل هذه الصورة بصورة طبق حقيقي من القائمة -->
+                    <img src="https://images.unsplash.com/photo-1625944012285-b1a4a408f654?q=80&w=1770" class="menu__img" alt="Dragon Roll">
+                    <h3 class="menu__name">Dragon Roll</h3>
+                    <p class="menu__description">Roll de langostino tempurizado y aguacate, cubierto con finas láminas de aguacate.</p>
+                    <span class="menu__price">12.00€</span>
+                </div>
+            </div>
+             <div class="section__center">
+                <a href="#" class="button">Ver Carta Completa</a>
+             </div>
+        </section>
+
+        <!-- ==================== CONTACT & RESERVATION ==================== -->
+        <section class="section contact" id="contact">
+            <div class="contact__container container grid">
+                <div class="contact__data">
+                    <h2 class="section__title">Contacto y Reservas</h2>
+                    <p class="contact__description">Llámanos para reservar tu mesa o para cualquier consulta. También puedes encontrarnos en la siguiente dirección.</p>
+                    <div class="contact__info">
+                        <p><i class="fas fa-phone"></i> +34 614 13 79 67</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Plaza del Conde de Casal, 5, 28007 Madrid</p>
+                    </div>
+                    <a href="tel:+34614137967" class="button">Llamar Ahora</a>
+                </div>
+                <div class="contact__map">
+                    <!-- Google Maps Embed -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.985855018616!2d-3.6738010846043!3d40.409307979366!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd42260655788c27%3A0x626694584288f3f8!2sPlaza%20del%20Conde%20de%20Casal%2C%205%2C%2028007%20Madrid%2C%20Spain!5e0!3m2!1sen!2sae!4v1664287311542!5m2!1sen!2sae" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <div class="footer__content">
+                <h3 class="footer__title">Sushiran Madrid</h3>
+                <p>La mejor experiencia de sushi en Madrid.</p>
+            </div>
+            <div class="footer__content">
+                <h3 class="footer__title">Horario</h3>
+                <p>Lunes - Domingo</p>
+                <p>12:00 - 16:00 / 19:00 - 23:30</p>
+            </div>
+            <div class="footer__content">
+                <h3 class="footer__title">Síguenos</h3>
+                <div class="footer__social">
+                    <a href="#" class="footer__social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="footer__social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="footer__social-link"><i class="fab fa-tripadvisor"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="footer__copy">&#169; 2025 Sushiran Madrid. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- ==================== MAIN JS ==================== -->
+    <script src="script.js"></script>
+</body>
+</html>
